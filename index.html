@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль студента</title>
+</head>
+<body>
+    <!-- 1-й семантический тег: Шапка профиля -->
+    <header>
+        <h1>Иван Иванов</h1>
+        <p>Студент курса по веб-разработке</p>
+    </header>
+
+    <!-- 2-й семантический тег: Основной контент -->
+    <main>
+        <!-- 3-й семантический тег: Секция "О себе" -->
+        <section>
+            <h2>Короткая биография</h2>
+            <!-- Тег для изображения (замените ссылку на свою, если нужно) -->
+            <img src="https://placeholder.com" alt="Фото студента">
+            <p>Привет! Я изучаю основы HTML и CSS. Увлекаюсь программированием, созданием интерфейсов и футболом. Стремлюсь стать профессиональным фронтенд-разработчиком.</p>
+        </section>
+
+        <!-- Секция с социальными сетями (заглушки) -->
+        <section>
+            <h2>Контакты и соцсети</h2>
+            <ul>
+                <li><a href="#">Telegram</a></li>
+                <li><a href="#">GitHub</a></li>
+                <li><a href="#">VK</a></li>
+            </ul>
+        </section>
+
+        <!-- Секция с контактной формой -->
+        <section>
+            <h2>Связаться со мной</h2>
+            <form action="#">
+                <!-- Поле ввода имени -->
+                <label for="username">Имя:</label><br>
+                <input type="text" id="username" name="username" required><br><br>
+
+                <!-- Поле ввода почты -->
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <!-- Кнопка отправки формы -->
+                <input type="submit" value="Отправить">
+            </form>
+        </section>
+    </main>
+
+    <!-- Дополнительный семантический тег: Подвал сайта -->
+    <footer>
+        <p>&copy; 2026 Профиль студента. Все права защищены.</p>
+    </footer>
+</body>
+</html>
